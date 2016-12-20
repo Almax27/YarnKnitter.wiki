@@ -1,4 +1,4 @@
 Welcome to the YarnKnitter wiki!
 
-[Scripting](Scripting)
+[Yarn Node Syntax](Yarn Node Syntax)
 
